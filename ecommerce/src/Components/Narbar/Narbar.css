@@ -1,0 +1,85 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0 1px 0 #ddd;
+
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #9893fb;
+    cursor: pointer;
+}
+.logo span{
+    color: #000;
+}
+.navbar{
+    flex: 1;
+    margin-left: 2rem;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #363636;
+    font-size: 20px;
+}
+.nav-links a:hover{
+    color: #9893fb;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.search-bar{
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+.search-button, 
+.icon-button{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    transition: color 0.2s ease;
+}
+.search-button:hover,
+.icon-button:hover{
+    color: #9893fb;
+}
+/*estilo para el contenedor del carrito de compras*/
+.icon-button{
+    position: relative;
+    display: inline-block;
+}
+/*estilo para el contador se muestra sobre el carrito de compras*/
+.counter{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #9893fb;
+    color: #fff;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;   
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    font-size: 10px;
+    
+}
